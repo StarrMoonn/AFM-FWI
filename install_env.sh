@@ -32,7 +32,7 @@ from importlib.metadata import version
 
 import deepwave
 import torch
-from afm import omega_loss
+from utils.afm import omega_loss
 
 assert version('deepwave') == '0.0.20' and callable(deepwave.scalar)
 if sys.argv[1] == 'cu124' and not torch.cuda.is_available():
