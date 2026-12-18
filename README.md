@@ -8,7 +8,7 @@ AFM compares normalized seismic traces using a quadratic Fourier discrepancy. Th
 
 | Path | Contents |
 | --- | --- |
-| [`afm.py`](afm.py) | AFM and fixed-order Fourier misfit, three continuation schedules, and optional observed-trace masking. |
+| [`utils/afm.py`](utils/afm.py) | AFM and fixed-order Fourier misfit, three continuation schedules, and optional observed-trace masking. |
 | [`Marmousi2/`](Marmousi2/) | Marmousi2 experiment notes and notebook release status. |
 | [`data/`](data/) | Processed synthetic P-wave velocity model and its [source and licence](data/Marmousi2-README.md). |
 
