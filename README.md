@@ -23,16 +23,17 @@ The paper denotes the weighting order by `r`; the implementation uses `s`. The e
 
 ## Getting started
 
-To use the standalone loss module, clone this repository and install NumPy and PyTorch in your environment. Select a CUDA-enabled PyTorch build if you plan to run the FWI example on a GPU.
+Clone the repository and run the [installation script](install_env.sh) with Bash on Linux or WSL and Python 3.10. It creates an isolated environment with **Deepwave 0.0.20** and **PyTorch 2.5.1**.
 
 ```bash
 git clone https://github.com/StarrMoonn/AFM-FWI.git
 cd AFM-FWI
-python -m pip install numpy torch
-python -c "from afm import afm, omega_loss"
+bash install_env.sh cpu      # CPU smoke test
+# Or: bash install_env.sh cu124  # NVIDIA GPU with a compatible driver
+source .venv-afm/bin/activate
 ```
 
-The Marmousi2 notebook run uses **Deepwave 0.0.20**. The import check above only verifies the standalone module; it does not run the inversion.
+The script checks a small Deepwave forward and backward pass. This verifies the installation, not the full inversion. Use `AFM_VENV=.venv-afm-cuda` to keep a separate GPU environment if the CPU environment already exists.
 
 ## Citation
 
