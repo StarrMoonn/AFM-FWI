@@ -16,10 +16,10 @@ AFM compares normalized seismic traces using a quadratic Fourier discrepancy. Th
 
 | Marmousi2 example | Configuration | Availability |
 | --- | --- | --- |
-| Adaptive AFM | `p=2`, sigmoid continuation from `s=4` toward `s=2` | Not yet included |
+| Adaptive AFM | `p=2`, sigmoid continuation from `s=4` toward `s=2` | [Open notebook](Marmousi2/Marmousi2-AFM-Sigmoid.ipynb) |
 | Fixed-order control | `p=2`, `s=2` throughout | [Open notebook](Marmousi2/Marmousi2-Fixed-p2-s2.ipynb) |
 
-The paper denotes the weighting order by `r`; the implementation uses `s`. The public notebook generates a 5 Hz Ricker source and synthetic observations in Deepwave. It does not need separately saved source samples or field recordings.
+The paper denotes the weighting order by `r`; the implementation uses `s`. Both notebooks generate a 5 Hz Ricker source and synthetic observations in Deepwave. Neither needs separately saved source samples or field recordings.
 
 ## Getting started
 
@@ -28,12 +28,11 @@ Clone the repository and run the [installation script](install_env.sh) with Bash
 ```bash
 git clone https://github.com/StarrMoonn/AFM-FWI.git
 cd AFM-FWI
-bash install_env.sh cpu      # CPU smoke test
-# Or: bash install_env.sh cu124  # NVIDIA GPU with a compatible driver
+bash install_env.sh cu124  # NVIDIA GPU with a compatible driver
 source .venv-afm/bin/activate
 ```
 
-The script checks a small Deepwave forward and backward pass. This verifies the installation, not the full inversion. Use `AFM_VENV=.venv-afm-cuda` to keep a separate GPU environment if the CPU environment already exists.
+Both notebooks use an NVIDIA CUDA GPU. `bash install_env.sh cpu` is available for a CPU-only installation smoke test, not to run the notebooks as written. The script checks a small Deepwave forward and backward pass. This verifies the installation, not the full inversion. Use `AFM_VENV=.venv-afm-cuda` to keep a separate GPU environment if the CPU environment already exists.
 
 ## Citation
 
