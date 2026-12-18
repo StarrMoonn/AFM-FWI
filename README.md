@@ -9,7 +9,7 @@ AFM compares normalized seismic traces using a quadratic Fourier discrepancy. Th
 | Path | Contents |
 | --- | --- |
 | [`utils/afm.py`](utils/afm.py) | AFM and fixed-order Fourier misfit, three continuation schedules, and optional observed-trace masking. |
-| [`Marmousi2/`](Marmousi2/) | Marmousi2 experiment notes and notebook release status. |
+| [`Marmousi2/`](Marmousi2/) | Marmousi2 notebooks and run notes. |
 | [`data/`](data/) | Processed synthetic P-wave velocity model and its [source and licence](data/Marmousi2-README.md). |
 
 ## Notebooks
@@ -17,9 +17,9 @@ AFM compares normalized seismic traces using a quadratic Fourier discrepancy. Th
 | Marmousi2 example | Configuration | Availability |
 | --- | --- | --- |
 | Adaptive AFM | `p=2`, sigmoid continuation from `s=4` toward `s=2` | Not yet included |
-| Fixed-order control | `p=2`, `s=2` throughout | Not yet included |
+| Fixed-order control | `p=2`, `s=2` throughout | [Open notebook](Marmousi2/Marmousi2-Fixed-p2-s2.ipynb) |
 
-The paper denotes the weighting order by `r`; the implementation uses `s`. The experiment generates its observations by forward modelling; it does not use field recordings.
+The paper denotes the weighting order by `r`; the implementation uses `s`. The public notebook generates a 5 Hz Ricker source and synthetic observations in Deepwave. It does not need separately saved source samples or field recordings.
 
 ## Getting started
 
